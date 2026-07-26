@@ -5,7 +5,7 @@
   <img src=https://media1.tenor.com/m/f2JvenPHQr4AAAAC/bannerman-house-stark.gif" />
 </p>
 
-<h3 align="center">Frontend Developer | B.Tech CSE  </h3>
+<h3 align="center">Developer | B.Tech CSE  </h3>
 
 ---
 
