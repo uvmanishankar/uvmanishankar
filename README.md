@@ -5,7 +5,7 @@
 
 <!-- Minimalist Action Bar -->
 <p align="center">
-  <a href="https://drive.google.com/file/d/1QrJahdnHH3wBvs89_dhgKJT8TdmuqcPR/view?usp=sharing">
+  <a href="https://drive.google.com/file/d/1HJdNhiqblMRJQW62959uS2-jaeQeGSoK/view?usp=sharing">
     <img src="https://img.shields.io/badge/RESUME-0F1D18?style=for-the-badge&logo=googledrive&logoColor=62D84E&labelColor=0F1D18" alt="Resume" />
   </a>
   <a href="https://www.linkedin.com/in/mani-shankar-reddy-udumula-779182278/">
